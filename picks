@@ -60,4 +60,361 @@ repopick 516097 # devicetrees: Add Retroid Pocket Duo Lite Plus
 # kernel/ayn/cq8725s-modules
 repopickchain 516096 # touch: Add Himax hxchipset touch driver
 
+# bionic
+repopick -p 520505 # libstdc++: Make the headers available to vendor
+
+# bootable/deprecated-ota
+repopick -p 517842 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# bootable/recovery
+repopick -p 520516 # fixup! recovery: Implement a volume manager
+
+# build/make
+repopick -p 520342 # Revert "Add vendor_supplemental_security_patches.xml into make file"
+
+# build/soong
+repopick -c 0 -p 523932 # core: Don't delete Soong API config-1.json
+
+# development
+repopick -p 517800 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# device/generic/car
+repopick -p 517801 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# device/generic/goldfish
+repopick -p 522655 # goldfish: Add hardware/google/camera soong namespace
+
+# device/google/atv
+repopick -p 517802 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# device/google_car
+repopick -p 517803 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# device/lineage/sepolicy
+repopickchain 506336 # sepolicy: add policies for Lineage fingerprint service
+
+# external/XMP-Toolkit-SDK
+repopick 520567 # Make xmp_toolkit_sdk available to vendor
+
+# external/avb
+repopick -p 517844 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# external/cldr
+repopick 520049 # DO NOT MERGE Update Android CLDR data from 2026c to 2026e. [C]
+
+# external/conscrypt
+repopick -p 520053 # Remove Chunghwa and NetLock CAs
+
+# external/dng_sdk
+repopick -p 517845 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# external/e2fsprogs
+repopick -p 517846 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# external/google-highway
+repopick 520566 # Make libhwy available to vendor
+
+# external/gptfdisk
+repopick -p 517847 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# external/icu
+repopickchain 520048 # DO NOT MERGE Update Android ICU data from 2026e to 2026f. [C]
+
+# external/libjxl
+repopick -p 517848 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# external/mksh
+repopick -p 517805 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# external/setupcompat
+repopick -p 517849 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# external/skia
+repopick 520565 # Make libskia_skcms available to vendor
+
+# external/tinyalsa
+repopick -p 517850 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# external/tinycompress
+repopick -p 517851 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# external/wpa_supplicant_8
+repopick -p 517806 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# external/zstd
+repopick -p 517807 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# frameworks/av
+repopick -p 520517 # libstagefright_wfd: Adapt to Surface based media APIs
+
+# frameworks/base
+repopickchain 523844 # SystemUI: Support back gesture on built-in secondary displays
+
+# frameworks/libs/systemui
+repopick -p 522582 # monet: Add pure black dark mode tones
+
+# frameworks/native
+repopick -p 517809 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# frameworks/opt/car/services
+repopick -p 517810 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# frameworks/opt/telephony
+repopick -p 517811 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# hardware/broadcom/wlan
+repopick -p 522648 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# hardware/google/camera
+repopick -p 520769 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# hardware/google/pixel
+repopickchain 522610 # mm: Update pixel-mm-gki.rc from CP4A
+
+# hardware/interfaces
+repopick -p 517812 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# hardware/libhardware
+repopick -p 522652 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# hardware/lineage/compat
+repopickchain 522738 # libgui: Update shim symbols for android-17.0.0_r2
+
+# hardware/nxp/nfc
+repopick -p 522651 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# hardware/qcom/wlan
+repopick -p 517853 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# hardware/qcom-caf/sm8450/data-ipa-cfg-mgr
+repopickchain 520776 # ipacm: compilation fix for AIDL
+
+# hardware/qcom-caf/sm8550/data-ipa-cfg-mgr
+repopickchain 520775 # ipacm: compilation fix for AIDL
+
+# hardware/qcom-caf/sm8650/data-ipa-cfg-mgr
+repopickchain 520774 # ipacm: compilation fix for AIDL
+
+# hardware/qcom-caf/sm8750/data-ipa-cfg-mgr
+repopickchain 520773 # ipacm: compilation fix for AIDL
+
+# hardware/qcom-caf/sm8750/display/core
+repopickchain 522743 # snapalloc: include <atomic> for atomic member
+
+# hardware/qcom-caf/sm8750/display/hal
+repopickchain 522737 # display: Include <mutex> explicitly
+
+# hardware/qcom-caf/wlan
+repopickchain 520651 # wifi_hal: Remove call of dummy function pasn_set_password
+
+# hardware/st/nfc
+repopick -p 517813 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# kernel/configs
+repopick -p 517854 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/apps/Car/Settings
+repopick -p 517814 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/apps/Car/SystemUI
+repopick -p 517815 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/apps/Canvas
+repopickchain 520518 # Canvas: Mark experimental API usage
+
+# packages/apps/CellBroadcastReceiver
+repopick -p 517816 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/apps/Contacts
+repopick -p 517855 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/apps/DocumentsUI
+repopick -p 517817 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/apps/EmergencyInfo
+repopick -p 517856 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/apps/Launcher3
+repopickchain 522879 # Launcher3: Relayout recents when the first task list is empty
+
+# packages/apps/Messaging
+repopick -p 517818 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/apps/Seedvault
+repopickchain 520324 # storage: Use room_schema_dir
+
+# packages/apps/Settings
+repopickchain 523251 # SetupChooseLockGeneric: Return RESULT_SKIP when skipping
+
+# packages/apps/SettingsIntelligence
+repopick -p 517857 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/apps/SetupWizard
+repopickchain 504770 # SUW: Optimize
+
+# packages/apps/Stk
+repopick -p 517858 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/apps/Tag
+repopick -p 517859 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/apps/ThemePicker
+repopick -p 520521 # fixup! stub: Import extra color bundles from CP2A
+
+# packages/apps/TvSettings
+repopick -p 517895 # TvSettings: Add Updater icon
+
+# packages/apps/TvSystemUI
+repopick -p 517860 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/apps/Twelve
+repopickchain 516625 # Twelve: Use room_schema_dir
+
+# packages/apps/Updater
+repopickchain 520323 # Updater: Use room_schema_dir
+
+# packages/apps/WallpaperPicker2
+repopick -p 520515 # fixup! WallpaperPicker2: Implement landscape layout
+
+# packages/inputmethods/LatinIME
+repopick -p 517861 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/modules/Bluetooth
+repopick -p 520045 # a2dp: Cap AAC offload bit rate to the peer MTU
+
+# packages/modules/Connectivity
+repopick -c 4 -p 520187 # Use BPF to block socket creation when restricted
+
+# packages/modules/ImsMedia
+repopick -p 517862 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/modules/ImsStack
+repopick -p 518890 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/modules/Nfc
+repopick -p 517822 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/modules/Permission
+repopick -p 517823 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/modules/Wifi
+repopick -p 517824 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/modules/adb
+repopick -p 517825 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/providers/BlockedNumberProvider
+repopick -p 517863 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/providers/CalendarProvider
+repopick -p 517864 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/providers/CallLogProvider
+repopick -p 517865 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/providers/ContactsProvider
+repopick -p 517866 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/providers/DownloadProvider
+repopick -p 517826 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/providers/MediaProvider
+repopick -p 517827 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/providers/TelephonyProvider
+repopick -p 517828 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/resources/devicesettings
+repopickchain 520512 # devicesettings: Build against platform APIs
+
+# packages/screensavers/PhotoTable
+repopick -p 517867 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/services/Car
+repopick -p 517877 # Revert "car_product: displaycompat: Add to soong namespaces"
+
+# packages/services/DeviceAsWebcam
+repopick -p 517830 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/services/Mms
+repopick -p 517831 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/services/Telecomm
+repopick -p 517832 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/services/Telephony
+repopick -p 517833 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# packages/wallpapers/LivePicker
+repopick -p 517868 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# system/bpf
+repopick -p 517869 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# system/ca-certificates
+repopick -p 520055 # Remove Chunghwa and NetLock CAs
+
+# system/chre
+repopick -p 517870 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# system/core
+repopick -p 520513 # fixup! init: don't skip starting a service with no domain if permissive
+
+# system/extras
+repopick -p 517871 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# system/fs/fs_mgr
+repopick -c 2 -p 523864 # libsnapshot: Restore dm-snapshot support
+
+# system/libziparchive
+repopick -p 517872 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# system/logging
+repopick -p 517873 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# system/media
+repopick -p 517874 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# system/memory/libdmabufheap
+repopick -p 517875 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# system/netd
+repopick -p 517876 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# system/security
+repopick -p 517837 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# system/sepolicy
+repopick -p 517838 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# system/timezone
+repopickchain 520051 # DO NOT MERGE Update Android TZDB from 2026e to 2026f. [C]
+
+# system/update_engine
+repopick -p 523863 # Revert "update_engine: Remove MapUpdateSnapshot call"
+
+# system/vold
+repopick -p 520520 # fixup! vold: Add support for ISO9660/UDF CD-ROM
+
+# system/zygote
+repopick -p 517841 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
+
+# tools/extract-utils
+repopickchain 522696 # extract_utils: add lib fixup for libaudiofoundation
+
+# vendor/lineage
+repopickchain 520564 # bootanimation: Generate full screen images
+
+# vendor/qcom/opensource/core-utils-vendor
+repopickchain 520325 # Remove include_dirs: ["."]
+
+# vendor/qcom/opensource/data-ipa-cfg-mgr-legacy-um
+repopickchain 520777 # ipacm: compilation fix for AIDL
+
+# vendor/qcom/opensource/display
+repopickchain 520772 # display-commonsys: compilation fixes for new PDK
+
+# vendor/qcom/opensource/vibrator
+repopickchain 517028 # VibratorSelector: Include <memory> and <string>
+
 wait
