@@ -54,9 +54,6 @@ repopickchain 515273 # BACKPORT: thermal: trip: Avoid skipping trips in thermal_
 # kernel/ayn/cq8725s-devicetrees
 repopick 513862 # devicetrees: Add Retroid Pocket Duo
 
-# kernel/ayn/cq8725s-modules
-repopickchain 513875 # audio: Add es8326 codec
-
 # packages/apps/Launcher3
 repopickchain 515288 # Launcher3: Show system bars in recents in app drawer only mode
 
