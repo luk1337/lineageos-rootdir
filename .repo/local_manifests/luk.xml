@@ -38,6 +38,7 @@
 
   <project name="TheMuppets/proprietary_vendor_retroidpocket_cq7790s-common" path="vendor/retroidpocket/cq7790s-common" groups="_devices,_devices_retroidpocket_duo" />
   <project name="TheMuppets/proprietary_vendor_retroidpocket_RPDuo" path="vendor/retroidpocket/RPDuo" groups="_devices,_devices_retroidpocket_duo" />
+  <project name="TheMuppets/proprietary_vendor_retroidpocket_RPDuoLitePlus" path="vendor/retroidpocket/RPDuoLitePlus" groups="_devices,_devices_retroidpocket_duo" />
 
   <project name="luk1337/proprietary_vendor_samsung_gts4lv-common" path="vendor/samsung/gts4lv-common" groups="_devices,_devices_samsung_gts4lv" />
   <project name="TheMuppets/proprietary_vendor_samsung_gts4lv" path="vendor/samsung/gts4lv" groups="_devices,_devices_samsung_gts4lv" revision="lineage-22.2" />
@@ -111,6 +112,7 @@
 
   <project name="LineageOS/android_device_retroidpocket_cq7790s-common" path="device/retroidpocket/cq7790s-common" groups="_devices,_devices_retroidpocket_duo" />
   <project name="LineageOS/android_device_retroidpocket_RPDuo" path="device/retroidpocket/RPDuo" groups="_devices,_devices_retroidpocket_duo" />
+  <project name="LineageOS/android_device_retroidpocket_RPDuoLitePlus" path="device/retroidpocket/RPDuoLitePlus" groups="_devices,_devices_retroidpocket_duo" />
   <project name="LineageOS/android_kernel_ayn_common-modules" path="kernel/ayn/common-modules" groups="_devices,_devices_retroidpocket_duo" />
   <project name="LineageOS/android_kernel_ayn_cq8725s-devicetrees" path="kernel/ayn/cq8725s-devicetrees" groups="_devices,_devices_retroidpocket_duo" />
   <project name="LineageOS/android_kernel_ayn_cq8725s-modules" path="kernel/ayn/cq8725s-modules" groups="_devices,_devices_retroidpocket_duo" />

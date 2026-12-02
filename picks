@@ -48,10 +48,22 @@ function rc() {
 # device/oneplus/sdm845-common
 repopickchain 515672 # sdm845-common: Do not balance msm_drm and kgsl_3d0 IRQs
 
+# device/retroidpocket/cq7790s-common
+repopick 516100 # cq7790s-common: Ship pwm-clk.ko, hxchipset_ts.ko modules
+
+# device/retroidpocket/RPDuoLitePlus
+repopickchain 516053 # RPDuoLitePlus: Setup display configurations
+
+# kernel/ayn/common-modules
+repopickchain 516383 # joystick: Add support for digital triggers
+
 # kernel/ayn/cq8725s
-repopickchain 515273 # BACKPORT: thermal: trip: Avoid skipping trips in thermal_zone_set_trips()
+repopickchain 516508 # clk: qcom: clk-rcg2: fix set_duty_cycle() integer overflow in boundary checks
 
 # kernel/ayn/cq8725s-devicetrees
-repopick 513862 # devicetrees: Add Retroid Pocket Duo
+repopickchain 516097 # devicetrees: Add Retroid Pocket Duo Lite Plus
+
+# kernel/ayn/cq8725s-modules
+repopickchain 516096 # touch: Add Himax hxchipset touch driver
 
 wait
