@@ -54,6 +54,9 @@ repopick 516100 # cq7790s-common: Ship pwm-clk.ko, hxchipset_ts.ko modules
 # device/retroidpocket/RPDuoLitePlus
 repopickchain 516053 # RPDuoLitePlus: Setup display configurations
 
+# hardware/ayn
+repopick 500338 # packages: AynParts: Support calibrating analog triggers
+
 # kernel/ayn/common-modules
 repopickchain 516383 # joystick: Add support for digital triggers
 
