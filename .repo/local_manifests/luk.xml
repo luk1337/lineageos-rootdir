@@ -36,6 +36,8 @@
   <project name="TheMuppets/proprietary_vendor_oneplus_sm8850-common" path="vendor/oneplus/sm8850-common" groups="_devices,_devices_oneplus_sm8850" />
   <project name="TheMuppets/proprietary_vendor_oneplus_fairlady" path="vendor/oneplus/fairlady" groups="_devices,_devices_oneplus_sm8850" />
 
+  <project name="TheMuppets/proprietary_vendor_ayn_cq8725s-common" path="vendor/ayn/cq8725s-common" groups="_devices,_devices_ayn_cq8725s" />
+  <project name="TheMuppets/proprietary_vendor_ayn_odin3portal" path="vendor/ayn/odin3portal" groups="_devices,_devices_ayn_cq8725s" />
   <project name="TheMuppets/proprietary_vendor_retroidpocket_cq7790s-common" path="vendor/retroidpocket/cq7790s-common" groups="_devices,_devices_ayn_cq8725s" />
   <project name="TheMuppets/proprietary_vendor_retroidpocket_RPDuo" path="vendor/retroidpocket/RPDuo" groups="_devices,_devices_ayn_cq8725s" />
   <project name="TheMuppets/proprietary_vendor_retroidpocket_RPDuoLitePlus" path="vendor/retroidpocket/RPDuoLitePlus" groups="_devices,_devices_ayn_cq8725s" />
@@ -110,6 +112,8 @@
   <project name="LineageOS/android_kernel_oneplus_sm8850-devicetrees" path="kernel/platform/kernel-6.12/vendor/oneplus/sm8850-devicetrees" groups="_devices,_devices_oneplus_sm8850" />
   <project name="LineageOS/android_kernel_oneplus_sm8850-modules" path="kernel/platform/kernel-6.12/vendor/oneplus/sm8850-modules" groups="_devices,_devices_oneplus_sm8850" />
 
+  <project name="LineageOS/android_device_ayn_cq8725s-common" path="device/ayn/cq8725s-common" groups="_devices,_devices_ayn_cq8725s" />
+  <project name="LineageOS/android_device_ayn_odin3portal" path="device/ayn/odin3portal" groups="_devices,_devices_ayn_cq8725s" />
   <project name="LineageOS/android_device_retroidpocket_cq7790s-common" path="device/retroidpocket/cq7790s-common" groups="_devices,_devices_ayn_cq8725s" />
   <project name="LineageOS/android_device_retroidpocket_RPDuo" path="device/retroidpocket/RPDuo" groups="_devices,_devices_ayn_cq8725s" />
   <project name="LineageOS/android_device_retroidpocket_RPDuoLitePlus" path="device/retroidpocket/RPDuoLitePlus" groups="_devices,_devices_ayn_cq8725s" />

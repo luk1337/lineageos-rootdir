@@ -45,6 +45,12 @@ function rc() {
 # build/make
 # repopick -f 332045 # Don't enforce vintf kernel requirements when building without LTO
 
+# device/ayn/cq8725s-common
+repopickchain 517643 # cq8725s-common: Decommonize mixer paths
+
+# device/ayn/odin3portal
+repopickchain 516596 # odin3portal: Build charger_rgb
+
 # device/oneplus/sdm845-common
 repopickchain 515672 # sdm845-common: Do not balance msm_drm and kgsl_3d0 IRQs
 
@@ -64,7 +70,11 @@ repopickchain 516383 # joystick: Add support for digital triggers
 repopickchain 516508 # clk: qcom: clk-rcg2: fix set_duty_cycle() integer overflow in boundary checks
 
 # kernel/ayn/cq8725s-devicetrees
-repopickchain 516097 # devicetrees: Add Retroid Pocket Duo Lite Plus
+changes=(
+    `rc 511007` # moorechip: Increase CPU and GPU fan trip hysteresis
+    `rc 516097` # devicetrees: Add Retroid Pocket Duo Lite Plus
+)
+repopick ${changes[@]}
 
 # kernel/ayn/cq8725s-modules
 repopickchain 516096 # touch: Add Himax hxchipset touch driver
