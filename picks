@@ -46,7 +46,7 @@ function rc() {
 # repopick -f 332045 # Don't enforce vintf kernel requirements when building without LTO
 
 # device/ayn/cq8725s-common
-repopickchain 517643 # cq8725s-common: Decommonize mixer paths
+repopickchain 517643 # cq8725s-common: Decommonize mixer_paths.xml
 
 # device/ayn/odin3portal
 repopickchain 516596 # odin3portal: Build charger_rgb
