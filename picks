@@ -54,9 +54,6 @@ repopick 516100 # cq7790s-common: Ship pwm-clk.ko, hxchipset_ts.ko modules
 # device/retroidpocket/RPDuoLitePlus
 repopickchain 516053 # RPDuoLitePlus: Setup display configurations
 
-# hardware/ayn
-repopickchain 517881 # packages: AynParts: Match kernel outer stick deadzone in calib preview
-
 # kernel/ayn/cq8725s
 repopickchain 516508 # clk: qcom: clk-rcg2: fix set_duty_cycle() integer overflow in boundary checks
 
