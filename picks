@@ -57,9 +57,6 @@ repopickchain 516053 # RPDuoLitePlus: Setup display configurations
 # hardware/ayn
 repopick 500338 # packages: AynParts: Support calibrating analog triggers
 
-# kernel/ayn/common-modules
-repopickchain 516383 # joystick: Add support for digital triggers
-
 # kernel/ayn/cq8725s
 repopickchain 516508 # clk: qcom: clk-rcg2: fix set_duty_cycle() integer overflow in boundary checks
 
