@@ -51,9 +51,6 @@ repopickchain 515672 # sdm845-common: Do not balance msm_drm and kgsl_3d0 IRQs
 # device/retroidpocket/cq7790s-common
 repopick 516100 # cq7790s-common: Ship pwm-clk.ko, hxchipset_ts.ko modules
 
-# device/retroidpocket/RPDuoLitePlus
-repopickchain 516053 # RPDuoLitePlus: Setup display configurations
-
 # kernel/ayn/cq8725s
 repopickchain 516508 # clk: qcom: clk-rcg2: fix set_duty_cycle() integer overflow in boundary checks
 
