@@ -55,11 +55,7 @@ repopick 516100 # cq7790s-common: Ship pwm-clk.ko, hxchipset_ts.ko modules
 repopickchain 516508 # clk: qcom: clk-rcg2: fix set_duty_cycle() integer overflow in boundary checks
 
 # kernel/ayn/cq8725s-devicetrees
-changes=(
-    `rc 511007` # moorechip: Increase CPU and GPU fan trip hysteresis
-    `rc 516097` # devicetrees: Add Retroid Pocket Duo Lite Plus
-)
-repopick ${changes[@]}
+repopick 516097 # devicetrees: Add Retroid Pocket Duo Lite Plus
 
 # kernel/ayn/cq8725s-modules
 repopickchain 516096 # touch: Add Himax hxchipset touch driver
