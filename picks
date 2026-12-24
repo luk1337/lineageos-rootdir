@@ -46,19 +46,19 @@ function rc() {
 # repopick -f 332045 # Don't enforce vintf kernel requirements when building without LTO
 
 # device/oneplus/sdm845-common
-repopickchain 515672 # sdm845-common: Do not balance msm_drm and kgsl_3d0 IRQs
+# repopickchain 515672 # sdm845-common: Do not balance msm_drm and kgsl_3d0 IRQs
 
 # device/retroidpocket/cq7790s-common
-repopick 516100 # cq7790s-common: Ship pwm-clk.ko, hxchipset_ts.ko modules
+# repopick 516100 # cq7790s-common: Ship pwm-clk.ko, hxchipset_ts.ko modules
 
 # kernel/ayn/cq8725s
-repopickchain 516508 # clk: qcom: clk-rcg2: fix set_duty_cycle() integer overflow in boundary checks
+# repopickchain 516508 # clk: qcom: clk-rcg2: fix set_duty_cycle() integer overflow in boundary checks
 
 # kernel/ayn/cq8725s-devicetrees
-repopick 516097 # devicetrees: Add Retroid Pocket Duo Lite Plus
+# repopick 516097 # devicetrees: Add Retroid Pocket Duo Lite Plus
 
 # kernel/ayn/cq8725s-modules
-repopickchain 516096 # touch: Add Himax hxchipset touch driver
+# repopickchain 516096 # touch: Add Himax hxchipset touch driver
 
 # bionic
 repopick -p 520505 # libstdc++: Make the headers available to vendor
