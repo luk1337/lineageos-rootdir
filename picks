@@ -183,6 +183,9 @@ repopick -p 522652 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_mer
 # hardware/lineage/compat
 repopickchain 522738 # libgui: Update shim symbols for android-17.0.0_r2
 
+# hardware/lineage/interfaces
+repopickchain 524390 # fingerprint: aidl: Include <functional>
+
 # hardware/nxp/nfc
 repopick -p 522651 # Merge tag 'android-17.0.0_r2' into staging/lineage-24.2_merge-android-17.0.0_r2
 
