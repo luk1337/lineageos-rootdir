@@ -63,12 +63,6 @@ repopick 516097 # devicetrees: Add Retroid Pocket Duo Lite Plus
 # kernel/ayn/cq8725s-modules
 repopickchain 516096 # touch: Add Himax hxchipset touch driver
 
-# bionic
-repopick -p 520505 # libstdc++: Make the headers available to vendor
-
-# bootable/recovery
-repopick -p 520516 # fixup! recovery: Implement a volume manager
-
 # build/soong
 changes=(
     520506 # soong: Declare the kernel header environment variables
@@ -83,15 +77,6 @@ repopick -p 522655 # goldfish: Add hardware/google/camera soong namespace
 
 # device/lineage/sepolicy
 repopickchain 506336 # sepolicy: add policies for Lineage fingerprint service
-
-# external/XMP-Toolkit-SDK
-repopick 520567 # Make xmp_toolkit_sdk available to vendor
-
-# external/google-highway
-repopick 520566 # Make libhwy available to vendor
-
-# external/skia
-repopick 520565 # Make libskia_skcms available to vendor
 
 # frameworks/av
 repopick -p 520517 # libstagefright_wfd: Adapt to Surface based media APIs
@@ -116,9 +101,6 @@ repopickchain 522737 # display: Include <mutex> explicitly
 
 # hardware/qcom-caf/wlan
 repopickchain 520651 # wifi_hal: Remove call of dummy function pasn_set_password
-
-# packages/apps/Canvas
-repopickchain 520518 # Canvas: Mark experimental API usage
 
 # packages/apps/Launcher3
 repopickchain 522879 # Launcher3: Relayout recents when the first task list is empty
@@ -149,9 +131,6 @@ repopick -c 4 -p 520187 # Use BPF to block socket creation when restricted
 
 # packages/resources/devicesettings
 repopickchain 520512 # devicesettings: Build against platform APIs
-
-# system/core
-repopick -p 520513 # fixup! init: don't skip starting a service with no domain if permissive
 
 # tools/extract-utils
 repopickchain 522696 # extract_utils: add lib fixup for libaudiofoundation
