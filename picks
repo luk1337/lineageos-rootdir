@@ -97,7 +97,7 @@ repopick 520565 # Make libskia_skcms available to vendor
 repopick -p 520517 # libstagefright_wfd: Adapt to Surface based media APIs
 
 # frameworks/base
-repopickchain 523844 # SystemUI: Support back gesture on built-in secondary displays
+repopickchain 524426 # SystemUI: Keep activities hidden while dozing without AOD
 
 # frameworks/libs/systemui
 repopick -p 522582 # monet: Add pure black dark mode tones
