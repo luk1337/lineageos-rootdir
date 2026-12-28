@@ -73,13 +73,13 @@ changes=(
 repopick -c 0 ${changes[@]}
 
 # frameworks/av
-repopick -p 520517 # libstagefright_wfd: Adapt to Surface based media APIs
+repopick 520517 # libstagefright_wfd: Adapt to Surface based media APIs
 
 # frameworks/base
 repopickchain 524426 # SystemUI: Keep activities hidden while dozing without AOD
 
 # frameworks/libs/systemui
-repopick -p 522582 # monet: Add pure black dark mode tones
+repopick 522582 # monet: Add pure black dark mode tones
 
 # hardware/lineage/compat
 repopickchain 522738 # libgui: Update shim symbols for android-17.0.0_r2
@@ -109,7 +109,7 @@ repopickchain 523251 # SetupChooseLockGeneric: Return RESULT_SKIP when skipping
 repopickchain 504770 # SUW: Optimize
 
 # packages/apps/TvSettings
-repopick -p 517895 # TvSettings: Add Updater icon
+repopick 517895 # TvSettings: Add Updater icon
 
 # packages/apps/Twelve
 repopickchain 516625 # Twelve: Use room_schema_dir
@@ -118,10 +118,10 @@ repopickchain 516625 # Twelve: Use room_schema_dir
 repopickchain 520323 # Updater: Use room_schema_dir
 
 # packages/modules/Bluetooth
-repopick -p 520045 # a2dp: Cap AAC offload bit rate to the peer MTU
+repopick 520045 # a2dp: Cap AAC offload bit rate to the peer MTU
 
 # packages/modules/Connectivity
-repopick -c 4 -p 520187 # Use BPF to block socket creation when restricted
+repopick -c 4 520187 # Use BPF to block socket creation when restricted
 
 # packages/resources/devicesettings
 repopickchain 520512 # devicesettings: Build against platform APIs
