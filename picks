@@ -65,7 +65,6 @@ repopickchain 516096 # touch: Add Himax hxchipset touch driver
 
 # build/soong
 changes=(
-    520506 # soong: Declare the kernel header environment variables
     522740 # soong: Restore reverse prebuilt deps across namespace boundaries
     522803 # soong: Split RBE cache write from generate two phase caching
     523867 # fsgen: Don't glob for Make-built dtbo images
