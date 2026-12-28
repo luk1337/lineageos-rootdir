@@ -121,7 +121,11 @@ repopickchain 520323 # Updater: Use room_schema_dir
 repopick 520045 # a2dp: Cap AAC offload bit rate to the peer MTU
 
 # packages/modules/Connectivity
-repopick -c 4 520187 # Use BPF to block socket creation when restricted
+changes=(
+    520186 # Firewall: Transport-based toggle support (3/3)
+    520187 # Use BPF to block socket creation when restricted
+)
+repopick -c 4 ${changes[@]}
 
 # packages/resources/devicesettings
 repopickchain 520512 # devicesettings: Build against platform APIs
