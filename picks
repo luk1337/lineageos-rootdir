@@ -72,9 +72,6 @@ changes=(
 )
 repopick -c 0 ${changes[@]}
 
-# device/generic/goldfish
-repopick -p 522655 # goldfish: Add hardware/google/camera soong namespace
-
 # device/lineage/sepolicy
 repopickchain 506336 # sepolicy: add policies for Lineage fingerprint service
 
