@@ -45,14 +45,11 @@ function rc() {
 # build/make
 # repopick -f 332045 # Don't enforce vintf kernel requirements when building without LTO
 
-# device/ayn/cq7790s-common
-repopickchain 523952 # cq7790s-common: Fix WFD blobs for Android 17 libgui ABI
-
 # device/oneplus/sdm845-common
 # repopickchain 515672 # sdm845-common: Do not balance msm_drm and kgsl_3d0 IRQs
 
 # device/retroidpocket/cq7790s-common
-repopickchain 522802 # cq7790s-common: Fix WFD blobs for Android 17 libgui ABI
+repopickchain 516100 # cq7790s-common: Ship pwm-clk.ko, hxchipset_ts.ko modules
 
 # kernel/ayn/cq8725s
 repopickchain 516508 # clk: qcom: clk-rcg2: fix set_duty_cycle() integer overflow in boundary checks
