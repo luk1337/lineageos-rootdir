@@ -80,12 +80,6 @@ repopick 522582 # monet: Add pure black dark mode tones
 # hardware/lineage/compat
 repopickchain 522738 # libgui: Update shim symbols for android-17.0.0_r2
 
-# hardware/qcom-caf/sm8750/display/core
-repopickchain 522743 # snapalloc: include <atomic> for atomic member
-
-# hardware/qcom-caf/sm8750/display/hal
-repopickchain 522737 # display: Include <mutex> explicitly
-
 # hardware/qcom-caf/wlan
 repopickchain 520651 # wifi_hal: Remove call of dummy function pasn_set_password
 
