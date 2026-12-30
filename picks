@@ -80,9 +80,6 @@ repopick 522582 # monet: Add pure black dark mode tones
 # hardware/lineage/compat
 repopickchain 522738 # libgui: Update shim symbols for android-17.0.0_r2
 
-# hardware/lineage/interfaces
-repopickchain 524390 # fingerprint: aidl: Include <functional>
-
 # hardware/qcom-caf/sm8750/display/core
 repopickchain 522743 # snapalloc: include <atomic> for atomic member
 
@@ -128,8 +125,5 @@ repopickchain 522696 # extract_utils: add lib fixup for libaudiofoundation
 
 # vendor/lineage
 repopickchain 520564 # bootanimation: Generate full screen images
-
-# vendor/qcom/opensource/vibrator
-repopickchain 517028 # VibratorSelector: Include <memory> and <string>
 
 wait
