@@ -57,7 +57,7 @@ changes=(
 repopick -c 0 ${changes[@]}
 
 # frameworks/av
-repopick 520517 # libstagefright_wfd: Adapt to Surface based media APIs
+repopickchain 523606 # Reapply "stagefright: remove Miracast sender code"
 
 # frameworks/base
 repopickchain 524426 # SystemUI: Keep activities hidden while dozing without AOD
@@ -67,6 +67,9 @@ repopick 522582 # monet: Add pure black dark mode tones
 
 # hardware/lineage/compat
 repopickchain 522738 # libgui: Update shim symbols for android-17.0.0_r2
+
+# hardware/lineage/wfd
+repopickchain 524441 # wfd: Add reuse lint check in pre-commit
 
 # hardware/qcom-caf/wlan
 repopickchain 520651 # wifi_hal: Remove call of dummy function pasn_set_password
@@ -106,7 +109,7 @@ repopickchain 520512 # devicesettings: Build against platform APIs
 repopickchain 522696 # extract_utils: add lib fixup for libaudiofoundation
 
 # vendor/lineage
-repopickchain 520564 # bootanimation: Generate full screen images
+repopickchain 523598 # config: Inherit hardware/lineage/wfd/wfd.mk by default
 
 # vendor/qcom/opensource/commonsys/fm
 repopick 520386 # Revert "FM: fm_hci/helium: Exclude from OSS builds"
