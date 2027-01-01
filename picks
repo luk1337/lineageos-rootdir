@@ -45,8 +45,14 @@ function rc() {
 # build/make
 # repopick -f 332045 # Don't enforce vintf kernel requirements when building without LTO
 
+# device/ayn/cq8725s-common
+repopickchain 525657 # cq8725s-common: Unblob vendor.qti.hardware.fm interfaces
+
 # device/oneplus/sdm845-common
 # repopickchain 515672 # sdm845-common: Do not balance msm_drm and kgsl_3d0 IRQs
+
+# device/retroidpocket/cq7790s-common
+repopickchain 525658 # cq7790s-common: Unblob vendor.qti.hardware.fm interfaces
 
 # build/soong
 changes=(
