@@ -108,4 +108,10 @@ repopickchain 522696 # extract_utils: add lib fixup for libaudiofoundation
 # vendor/lineage
 repopickchain 520564 # bootanimation: Generate full screen images
 
+# vendor/qcom/opensource/commonsys/fm
+repopick 520386 # Revert "FM: fm_hci/helium: Exclude from OSS builds"
+
+# vendor/qcom/opensource/interfaces
+repopick 458909 # interfaces: Add reversed vendor.qti.hardware.fm hidl and aidl interfaces
+
 wait
