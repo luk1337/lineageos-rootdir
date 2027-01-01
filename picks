@@ -89,9 +89,6 @@ repopickchain 520324 # storage: Use room_schema_dir
 # packages/apps/Settings
 repopickchain 523251 # SetupChooseLockGeneric: Return RESULT_SKIP when skipping
 
-# packages/apps/SetupWizard
-repopickchain 504770 # SUW: Optimize
-
 # packages/apps/Twelve
 repopickchain 516625 # Twelve: Use room_schema_dir
 
